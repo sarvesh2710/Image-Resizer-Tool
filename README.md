@@ -1,24 +1,26 @@
 Image Resizer Tool
-A powerful Python-based batch image resizing tool that automatically processes all images in a folder with multiple resize options and format support.
 
-Features
-Batch Processing: Resize all images in a folder automatically
+ A powerful Python-based batch image resizing tool that automatically processes all images in a folder with multiple resize options and format support.
+ 
+Features 
+>Batch Processing: Resize all images in a folder automatically
 
-Multiple Resize Options: Width, height, scale factor, or exact dimensions
+>Multiple Resize Options: Width, height, scale factor, or exact dimensions
 
-Aspect Ratio Maintenance: Optional aspect ratio preservation
+>Aspect Ratio Maintenance: Optional aspect ratio preservation
 
-Format Support: JPG, JPEG, PNG, BMP, TIFF, WEBP
+>Format Support: JPG, JPEG, PNG, BMP, TIFF, WEBP
 
-Quality Control: Adjustable JPEG quality (1-100)
+>Quality Control: Adjustable JPEG quality (1-100)
 
-Error Handling: Continues processing even if some images fail
+>Error Handling: Continues processing even if some images fail
 
-Detailed Logging: Shows progress and summary statistics
+>Detailed Logging: Shows progress and summary statistics
 
-Flexible Output: Custom output folder support
+>Flexible Output: Custom output folder support
 
 Installation
+
 Prerequisites
 Python 3.6 or higher
 
