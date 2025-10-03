@@ -1,4 +1,5 @@
 🖼️ Batch Image Resizer Tool
+
 A powerful and efficient Python tool for batch resizing and converting images. Automate your image processing workflow with multiple resize options and format support.
 
 ✨ Features
